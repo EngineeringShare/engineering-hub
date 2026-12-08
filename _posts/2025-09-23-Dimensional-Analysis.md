@@ -48,12 +48,12 @@ Select a tab to switch between the presentation, worked example and formulae ref
   <section class="da-panel" id="da-panel-difficult-example" role="tabpanel" aria-labelledby="da-tab-difficult-example" tabindex="0" hidden>
     <p>A more complex worked example using dimensional analysis and application of a model to a real-world scenario.</p>
     <div class="da-pdf-shell">
-      <iframe id="da-pdf-difficult-example" title="Difficult worked dimensional analysis example PDF" src="https://engineeringshare.github.io/engineering-resources/worked_examples/Dimensional%20Analysis%20-%20Hard%20Example.pdf" loading="lazy" allow="fullscreen" allowfullscreen></iframe>
+      <iframe id="da-pdf-difficult-example" title="Difficult worked dimensional analysis example PDF" src="https://engineeringshare.github.io/engineering-resources/worked_examples/Dimensional%20Analysis%20Hard%20Example.pdf" loading="lazy" allow="fullscreen" allowfullscreen></iframe>
     </div>
     <div class="da-resource-actions">
       <button type="button" class="da-fullscreen" data-frame="da-pdf-difficult-example" aria-label="View worked example in fullscreen">⛶ Fullscreen</button>
     </div>
-    <p class="da-pdf-link"><a href="https://engineeringshare.github.io/engineering-resources/worked_examples/Dimensional%20Analysis%20-%20Hard%20Example.pdf" target="_blank" rel="noopener noreferrer">Open worked example PDF in a new tab ↗</a></p>
+    <p class="da-pdf-link"><a href="https://engineeringshare.github.io/engineering-resources/worked_examples/Dimensional%20Analysis%20Hard%20Example.pdf" target="_blank" rel="noopener noreferrer">Open worked example PDF in a new tab ↗</a></p>
   </section>
 
   <section class="da-panel" id="da-panel-formulae" role="tabpanel" aria-labelledby="da-tab-formulae" tabindex="0" hidden>
