@@ -22,6 +22,7 @@ Select a tab to switch between the presentation, worked example and formulae ref
   <div class="da-tab-list" role="tablist" aria-label="Dimensional analysis lesson materials">
     <button type="button" class="da-tab" id="da-tab-presentation" role="tab" aria-controls="da-panel-presentation" aria-selected="true" tabindex="0">Presentation</button>
     <button type="button" class="da-tab" id="da-tab-example" role="tab" aria-controls="da-panel-example" aria-selected="false" tabindex="-1">Worked Example</button>
+    <button type="button" class="da-tab" id="da-tab-difficult-example" role="tab" aria-controls="da-panel-difficult-example" aria-selected="false" tabindex="-1">Difficult Worked Example</button>
     <button type="button" class="da-tab" id="da-tab-formulae" role="tab" aria-controls="da-panel-formulae" aria-selected="false" tabindex="-1">Formulae Reference Sheet</button>
   </div>
 
@@ -34,7 +35,7 @@ Select a tab to switch between the presentation, worked example and formulae ref
   </section>
 
   <section class="da-panel" id="da-panel-example" role="tabpanel" aria-labelledby="da-tab-example" tabindex="0" hidden>
-    <p>A worked example applying dimensional analysis to a SUVAT equation. A more complex example will be added in the future.</p>
+    <p>A worked example applying dimensional analysis to a SUVAT equation.</p>
     <div class="da-pdf-shell">
       <iframe id="da-pdf-example" title="Worked dimensional analysis example PDF" src="https://engineeringshare.github.io/engineering-resources/worked_examples/Example%20Solving%20Dimensional%20Analysis.pdf" loading="lazy" allow="fullscreen" allowfullscreen></iframe>
     </div>
@@ -42,6 +43,17 @@ Select a tab to switch between the presentation, worked example and formulae ref
       <button type="button" class="da-fullscreen" data-frame="da-pdf-example" aria-label="View worked example in fullscreen">⛶ Fullscreen</button>
     </div>
     <p class="da-pdf-link"><a href="https://engineeringshare.github.io/engineering-resources/worked_examples/Example%20Solving%20Dimensional%20Analysis.pdf" target="_blank" rel="noopener noreferrer">Open worked example PDF in a new tab ↗</a></p>
+  </section>
+
+  <section class="da-panel" id="da-panel-difficult-example" role="tabpanel" aria-labelledby="da-tab-difficult-example" tabindex="0" hidden>
+    <p>A more complex worked example using dimensional analysis and application of a model to a real-world scenario.</p>
+    <div class="da-pdf-shell">
+      <iframe id="da-pdf-difficult-example" title="Difficult worked dimensional analysis example PDF" src="https://engineeringshare.github.io/engineering-resources/worked_examples/Dimensional%20Analysis%20-%20Hard%20Example.pdf" loading="lazy" allow="fullscreen" allowfullscreen></iframe>
+    </div>
+    <div class="da-resource-actions">
+      <button type="button" class="da-fullscreen" data-frame="da-pdf-difficult-example" aria-label="View worked example in fullscreen">⛶ Fullscreen</button>
+    </div>
+    <p class="da-pdf-link"><a href="https://engineeringshare.github.io/engineering-resources/worked_examples/Dimensional%20Analysis%20-%20Hard%20Example.pdf" target="_blank" rel="noopener noreferrer">Open worked example PDF in a new tab ↗</a></p>
   </section>
 
   <section class="da-panel" id="da-panel-formulae" role="tabpanel" aria-labelledby="da-tab-formulae" tabindex="0" hidden>
@@ -248,7 +260,7 @@ Select a tab to switch between the presentation, worked example and formulae ref
 
 ## Additional resources
 
-- [YouTube: Dimensional Analysis](https://youtu.be/vWovdihteqs?si=77iziw5kXnqq7i6q)
+- [YouTube: Dimensional Analysis (The Organic Chemistry Tutor)](https://youtu.be/vWovdihteqs?si=77iziw5kXnqq7i6q) - This is a tad basic, but it is a good introduction to the topic.
 
 ---
 

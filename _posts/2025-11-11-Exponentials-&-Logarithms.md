@@ -45,6 +45,10 @@ units:
 
 ## Other Materials:
 
+- [YouTube: Logarithms - The easy way (The Organic Chemistry Tutor)](https://youtu.be/kqVpPSzkTYA?si=mgLWc81VuC2JuIdL)
+- [YouTube: Solving Logarithmic Equations (The Organic Chemistry Tutor)](https://youtu.be/fnhFneOz6n8?si=-YjbVbngDuqjZm_5)
+
+
 ## ---
 
 <a href="https://engineeringshare.github.io/engineering-hub">🏠 Home</a>
